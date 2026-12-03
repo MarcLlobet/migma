@@ -1,0 +1,2 @@
+# Benchmark scripts run with plain node. Convert them, then delete the line.
+/bench/*.mjs
